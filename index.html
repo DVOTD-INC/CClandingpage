@@ -390,6 +390,17 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 .wcard .k{font:600 11px Montserrat,Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink);display:block;margin-bottom:14px}
 .wcard h3{font-size:30px;margin-bottom:12px}
 .wcard p{font-size:15px;color:var(--muted)}
+/* What's new (Dec 2026) */
+.newsec{position:relative;background:var(--bg);border-top:1px solid var(--border-soft)}
+.newcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:8px}
+.newcol h3{font-size:22px;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.newcol h3 i{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px 3px color-mix(in srgb,var(--accent) 50%,transparent)}
+.nlist{display:grid;gap:12px}
+.nitem{background:var(--surface);border:1px solid var(--border-soft);border-radius:var(--r);padding:18px 20px;transition:border-color .3s}
+.nitem:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--border))}
+.nitem b{display:block;font-size:16.5px;color:var(--text);margin-bottom:5px}
+.nitem p{font-size:14.5px;color:var(--muted);line-height:1.5}
+@media(max-width:860px){.newcols{grid-template-columns:1fr;gap:32px}}
 @media(max-width:640px){.wcard{aspect-ratio:auto;min-height:0;padding:28px 24px 26px}}
 /* lift: the red band that closes the story */
 .lift{background:linear-gradient(180deg,#d90429 0%,#c00324 60%,#a80320 100%);color:#fff;position:relative}
@@ -631,7 +642,7 @@ footer .legal a:hover{color:var(--text)}
           <p>After the event, attendees get a text with the questions you configured — feedback, reflection, or follow-up commitments. Your questions, your voice.</p>
           <p class="why"><b>Why it matters to you:</b> feedback arrives while the experience is still fresh, with response rates a survey link emailed a week later can't touch.</p></article>
         <article class="j-step" data-step="7"><span class="n">STEP 08</span><h3>Their plan, delivered</h3>
-          <p>Each attendee receives a personal plan built from their own goals, challenges and every note they captured across the event. Their top priorities — prioritized, concrete, ready to run.</p>
+          <p>Each attendee receives a personal plan built from their own goals, challenges and every note they captured across the event. Their top priorities — prioritized, concrete, ready to run. They reply PLAN at the close, and it arrives right in their text thread.</p>
           <p class="why"><b>Why it matters to you:</b> yours is the conference that sent every attendee home with a plan. That's the story they tell about you, and the reason they come back.</p></article>
         <article class="j-step" data-step="8"><span class="n">STEP 09</span><h3>And you saw all of it happen</h3>
           <p>While your attendees experienced a companion, you were watching the event from the inside — live, not three weeks later in a survey.</p>
@@ -692,6 +703,49 @@ footer .legal a:hover{color:var(--text)}
   </div>
 </section>
 
+<!-- ========================= WHAT'S NEW ========================= -->
+<section class="newsec" id="new">
+  <div class="wrap">
+    <div class="sec-head narrow reveal">
+      <span class="eyebrow">New this season</span>
+      <h2>Built from what event teams asked for.</h2>
+      <p class="lede">Every feature below came out of live walkthroughs with event hosts. All of it still runs by text, with nothing to download.</p>
+    </div>
+    <div class="newcols">
+      <div class="newcol reveal">
+        <h3><i></i>For your attendees</h3>
+        <div class="nlist">
+          <div class="nitem"><b>A number worth saving</b><p>The first text arrives with a contact card, so the companion is saved on their phone under your event's name.</p></div>
+          <div class="nitem"><b>Three questions, one reply</b><p>Goals and challenges are asked together and answered in a single text. Late arrivals go straight to what's happening now.</p></div>
+          <div class="nitem"><b>"What did I miss?"</b><p>Stepped out for a call? Live session transcription lets the companion catch them up on what was just said on stage.</p></div>
+          <div class="nitem"><b>Ask anything</b><p>Parking, Wi-Fi, the next session, the keynote's topic: answered from your event's own information, or pointed to your host desk.</p></div>
+          <div class="nitem"><b>Who should I meet?</b><p>Introductions by shared interest, drawn from what attendees said they came for.</p></div>
+          <div class="nitem"><b>A photo is a note</b><p>A slide or a workbook page counts. After a couple, the rest are saved quietly so people stay with the speaker.</p></div>
+          <div class="nitem"><b>Replies their way</b><p>Choose concise, standard, detailed or bullet-point replies for your audience.</p></div>
+          <div class="nitem"><b>Their plan, in the thread</b><p>At the close they reply PLAN, and their personal plan arrives in the same text conversation minutes later.</p></div>
+          <div class="nitem"><b>Share with my coach</b><p>Attendees can choose to share their notes and plan with their coach or mentor. Everyone else's stay private.</p></div>
+        </div>
+      </div>
+      <div class="newcol reveal s1">
+        <h3><i></i>For your team</h3>
+        <div class="nlist">
+          <div class="nitem"><b>Live session transcription</b><p>Sessions are transcribed as they happen, powering catch-ups and summaries.</p></div>
+          <div class="nitem"><b>Session summaries</b><p>An executive brief the moment each session ends, including the questions the room raised.</p></div>
+          <div class="nitem"><b>Room signals and question topics</b><p>The minutes that moved the room, and "people keep asking about…" alerts with a pointer to the session that covers it.</p></div>
+          <div class="nitem"><b>Flag this moment</b><p>Your moderator marks a moment as it happens, for the recap and the session summary.</p></div>
+          <div class="nitem"><b>Who hasn't engaged yet</b><p>See who scanned in but hasn't replied, so your team can follow up while it still matters.</p></div>
+          <div class="nitem"><b>Leads, consent first</b><p>Attendees who opted in, matched to your programs and offers by their own words.</p></div>
+          <div class="nitem"><b>Net Promoter Score</b><p>One end-of-event question and a live card for your team. Never a score per person.</p></div>
+          <div class="nitem"><b>Coach report</b><p>The notes and plans of attendees who chose to share, in one downloadable report per event.</p></div>
+          <div class="nitem"><b>Confidential by design</b><p>Off-the-record moments and topics you name are never repeated, and recaps are paraphrased, not recited.</p></div>
+          <div class="nitem"><b>Your companion, your name</b><p>Give it a name or a role ("Hi, I'm your Executive Assistant"), with your branding and your event's knowledge.</p></div>
+          <div class="nitem"><b>Guardrails for regulated industries</b><p>In mortgage lending, for example, it never quotes rates, loan terms or qualification, and points to a licensed professional.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ========================== PHASES ============================ -->
 <section class="phases" id="phases">
   <div class="wrap">
@@ -726,7 +780,7 @@ footer .legal a:hover{color:var(--text)}
         </div>
       </div>
     </div>
-    <p class="boundary reveal"><b>One boundary, always.</b> Convention hosts see each attendee's engagement scoring and insight, never their raw personal notes. And attendees never see a score, a grade or a leaderboard; they only ever experience personalized guidance. That trust is exactly why the data is real.</p>
+    <p class="boundary reveal"><b>One boundary, always.</b> Convention hosts see each attendee's engagement scoring and insight, never their raw personal notes, unless an attendee chooses to share them with their coach. And attendees never see a score, a grade or a leaderboard; they only ever experience personalized guidance. That trust is exactly why the data is real.</p>
   </div>
 </section>
 
